@@ -5,5 +5,6 @@
   "212781064026@s.whatsapp.net",
   "212703235794@s.whatsapp.net",
   "201224316626@s.whatsapp.net",
-  "204454133518584@lid"
+  "204454133518584@lid",
+  "221787366429@s.whatsapp.net"
 ]
